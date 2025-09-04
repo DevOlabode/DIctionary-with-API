@@ -1,1 +1,0 @@
-- can you style this app to make it fun and modern. Make it so fun that when a user sees it he will wanna test it just because of the styling and layout
