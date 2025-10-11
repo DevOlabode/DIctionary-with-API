@@ -33,6 +33,10 @@ This is a simple, modern, and professional dictionary web application that allow
 - `style.css` - Stylesheet with modern and professional styling.
 - `index.js` - JavaScript logic for handling form submission, API calls, and UI updates.
 
+## Live Demo
+
+Link : dictionary-with-a0nej4w2b-samuel-olabodes-projects.vercel.app
+
 ## Future Improvements
 
 - Add support for synonyms, antonyms, and example sentences.
