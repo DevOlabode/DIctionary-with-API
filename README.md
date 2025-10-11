@@ -35,7 +35,7 @@ This is a simple, modern, and professional dictionary web application that allow
 
 ## Live Demo
 
-Link : dictionary-with-a0nej4w2b-samuel-olabodes-projects.vercel.app
+Link : [Live Link](https://dictionary-with-a0nej4w2b-samuel-olabodes-projects.vercel.app/)
 
 ## Future Improvements
 
